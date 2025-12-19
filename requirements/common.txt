@@ -1,0 +1,4 @@
+gmsh==4.9.5
+numpy
+pyvis==0.1.9
+pyyaml==6.0.0
